@@ -1,3 +1,7 @@
+## How do I change the prefiltered countries?
+Edit the last line in config.pyc
+This way you can hand in the whole dataset but remove/add records by removing/adding countries
+
 ## It is slow!
 Yes. This is due the nature of the data and the amount of dimensions (**32 which is the max**):
 
