@@ -1,0 +1,1 @@
+Tests can be accessed under localhost:8080/tests.
