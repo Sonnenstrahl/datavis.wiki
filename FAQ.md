@@ -24,6 +24,7 @@ then we need to combine it with its corresponding day and track count and sum in
 
 **Solutions could be:**
 * Flatten the data
+* Remove unnecessary fields from the data, can be done in python when pymongo is called, this should significantly reduce the size, since about half of the csv columns aren't used for the visualization (but the data would get lost)
 * Remove certain filters and/or charts in order to cut down in dimensions
 * Explore webworker solutions
 * Try Objects instead of arrays for the heatmap and grouped_activities charts (as mentioned here: https://groups.google.com/forum/#!topic/dc-js-user-group/uMJafemtwjg)
