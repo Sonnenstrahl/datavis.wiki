@@ -1,4 +1,4 @@
-## Frontend
+## Frontend
 
 This project uses Jasmine for testing.
 
