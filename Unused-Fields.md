@@ -53,12 +53,6 @@
     'av39': False,
     'av40': False,
     'av41': False,
-    'av42': False,
-    'av43': False,
-    'av44': False,
-    'av45': False,
-    'av46': False,
-    'av47': False,
     'sspart': False,
     'ocombtw': False,
     'propbwt': False
