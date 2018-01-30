@@ -1,3 +1,10 @@
+## What to read to get an overview over dc.js and crossfilter?
+* [dc.js Documentation](https://dc-js.github.io/dc.js/docs/html/index.html)
+* [dc.js FAQ](https://github.com/dc-js/dc.js/wiki/FAQ)
+* [dc.js examples](http://dc-js.github.io/dc.js/examples/)
+* [SO what are reduceAdd,reduceRemove,reduceInitial](https://stackoverflow.com/questions/16767231/what-are-the-reduceadd-reducesum-reduceremove-functions-in-crossfilter-how-s)
+* [crossfilter API](https://github.com/square/crossfilter/wiki/API-Reference)
+
 ## How do I change the prefiltered countries?
 Edit the last line in config.pyc
 This way you can hand in the whole dataset but remove/add records by removing/adding countries
@@ -32,10 +39,3 @@ then we need to combine it with its corresponding day and track count and sum in
 **For now:**
 * I suggest limiting your data to a max of 200'000 records
 * Disable the heatmap and groupedActivities PieChart (this wont reduce initial loadtime but will reduce the time it takes to update other charts when filtering (although it is already okayish responsive)
-
-## What to read to get an overview over dc.js and crossfilter?
-* [dc.js Documentation](https://dc-js.github.io/dc.js/docs/html/index.html)
-* [dc.js FAQ](https://github.com/dc-js/dc.js/wiki/FAQ)
-* [dc.js examples](http://dc-js.github.io/dc.js/examples/)
-* [SO what are reduceAdd,reduceRemove,reduceInitial](https://stackoverflow.com/questions/16767231/what-are-the-reduceadd-reducesum-reduceremove-functions-in-crossfilter-how-s)
-* [crossfilter API](https://github.com/square/crossfilter/wiki/API-Reference)
